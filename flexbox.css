@@ -1,0 +1,15 @@
+.FlexExample{
+    width:1320px;
+    margin:auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.FlexItem{
+    background-color: aqua;
+    color: black;
+    margin:10px;
+    width:500px;
+    text-align:center;
+
+}

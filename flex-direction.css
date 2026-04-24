@@ -1,0 +1,22 @@
+.main{
+    width:500px;
+    height:600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin:auto;
+    background-color: blueviolet;
+}
+
+.box1{
+    width:100px;
+    height:100px;
+    background-color: green;
+}
+
+.box2{
+    width:100px;
+    height:100px;
+    background-color: yellow;
+}

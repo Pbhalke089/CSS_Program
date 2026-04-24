@@ -1,0 +1,38 @@
+/* Pseudo element */
+/* p{
+    font-size: 40px;
+} */
+
+
+/* Pseudo Class */
+/* .main p:first-child{
+    font-size: 30px;
+}
+
+.main p:nth-child(3){
+    color:palevioletred;
+}
+
+.mainInner{
+    width:500px;
+    height:300px;
+    margin:auto;
+    background-color:aqua;
+}
+
+.main>h1{
+    color:red;
+} */
+
+.hoverBox{
+    width:300px;
+    height:300px;
+    transition: 2s;
+    background-color:purple;
+    color: aliceblue;
+}
+
+.hoverBox:hover{
+    color: black;
+    background-color: chartreuse;
+}

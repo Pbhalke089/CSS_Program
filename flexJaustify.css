@@ -1,0 +1,23 @@
+.flexExample{
+    width:1200px;
+    margin:auto;
+    display:flex;
+    gap:20px;
+    align-items: center;
+    margin-bottom: 50px;
+    justify-content: space-around;
+    border: 2px solid black;
+
+}
+.items{
+    width:200px;
+    text-align: center;
+    
+    padding:30px 0px;
+    box-shadow: 0px 0px 10px 2px green;
+}
+.items img{
+    width:50px;
+
+    
+}
